@@ -1,0 +1,23 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go test binary
+*.test
+
+# Coverage and profiling output
+*.out
+*.prof
+
+# Go workspace (local multi-module development)
+go.work
+go.work.sum
+
+# JetBrains IDE
+.idea/
+
+# macOS
+.DS_Store
